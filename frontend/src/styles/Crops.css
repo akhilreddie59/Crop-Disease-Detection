@@ -1,0 +1,54 @@
+.crops-container {
+    text-align: center;
+    padding: 40px;
+    background-color: black;
+    color: white;
+  }
+  
+  .crops-title {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  .crops-sub-title {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: yellowgreen;
+    font-family: inherit;
+  }
+  
+  .crops-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .crop-card {
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .crop-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+    border-radius: 10px;
+  }
+  
+  .crop-card p {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: black;
+  }
+  
+  .crop-card:hover {
+    transform: scale(1.05);
+  }
+  

@@ -1,0 +1,190 @@
+.about-container {
+  width: 100%;
+  height: 100vh; /* Full viewport height */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* Align content at the top */
+  align-items: center;
+}
+
+.hero-section {
+  width: 100%;
+  height: 40vh; /* Adjust height as needed */
+  background: url("../assets/about-bg.png") no-repeat center center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.hero-content h2 {
+  margin: 0;
+  padding: 0;
+  font-size: 3rem;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+/* General Styling */
+.about-page {
+  text-align: center;
+}
+
+.about-section {
+  padding:  20px;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-container h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.about-container p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Team Members Section */
+.team-section {
+  padding: 50px 20px;
+  background-color: #fff;
+}
+
+.team-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+
+.team-card:hover {
+  transform: scale(1.05);
+}
+
+.team-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.team-info {
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+.team-info h3 {
+  font-size: 1.2rem;
+  margin: 5px 0;
+}
+
+.team-info p {
+  font-size: 1rem;
+  color: gray;
+}
+.about-container {
+  background-color: #181a16;
+  color: white;
+  padding: 50px;
+  text-align: left;
+  height: 220px;
+  width: 1000vw;
+  flex-wrap: wrap;
+}
+
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.about-logo {
+  max-width: 250px;
+}
+
+.about-logo img {
+   width: 50px;
+  height: auto;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.about-logo p {
+  font-size: 14px;
+  color: #e5e0e0;
+}
+
+.social-icons i {
+  font-size: 20px;
+  margin: 10px 10px 0 0;
+  cursor: pointer;
+  color: #bdbdbd;
+}
+
+.about-links,
+.about-news,
+.about-contact {
+  max-width: 250px;
+}
+
+h3 {
+  font-size: 18px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 8px 0;
+  font-size: 14px;
+  color: #bdbdbd;
+  cursor: pointer;
+}
+
+.about-news p,
+.about-contact p {
+  font-size: 14px;
+  color: #bdbdbd;
+  margin-bottom: 8px;
+}
+
+input {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  width: 80%;
+}
+
+button {
+  background-color: #48a64c;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  margin-left: 5px;
+  border-radius: 5px;
+}
+
+footer {
+  margin-top: 50px;
+  border-top: 1px solid #444;
+  padding-top: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #bdbdbd;
+}

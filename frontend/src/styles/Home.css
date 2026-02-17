@@ -1,0 +1,210 @@
+/* Home Container */
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+/* Hero Section */
+.hero-content h4 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: goldenrod;
+  text-transform: uppercase;
+}
+
+.hero-content h1 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.gradient-text {
+  font-size: 50px;
+  font-weight: bold;
+  background: linear-gradient(to right, #11998e, #38ef7d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: oldlace;
+}
+
+/* Scan Button */
+.scan-button {
+  padding: 12px 24px;
+  font-size: 18px;
+  background: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.scan-button:hover {
+  background: linear-gradient(to right, #24924c, #e64a19);
+  transform: scale(1.05);
+}
+
+/* Feature Cards */
+.feature-cards {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  width: 100%;
+  height: auto;
+  display: flex;
+  margin: 10px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease-in-out;
+}
+
+.feature-card h4 {
+  font-size: 16px;
+  color: yellow;
+}
+
+.feature-card:hover {
+  transform: scale(1.05);
+}
+
+.feature-card h2 {
+  font-size: 20px;
+  margin: 10px 0;
+}
+
+.feature-card img {
+  width: 100px;
+}
+
+/* Gallery Form Container */
+.gallery-form-container {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 450px;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Form Heading */
+.gallery-form-container h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* Form Inputs */
+.gallery-form-container form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.gallery-form-container label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 5px;
+  align-self: flex-start;
+}
+
+.gallery-form-container input[type="text"],
+.gallery-form-container input[type="file"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* Buttons */
+/* Add spacing between Predict Disease and Go Back buttons */
+.gallery-form-container button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  margin-top: 10px; /* Adds spacing between buttons */
+}
+
+
+.predict-button {
+  background: #28a745;
+  color: white;
+  margin-bottom: 10px;
+  padding: 20px;
+}
+
+.predict-button:hover {
+  background: #218838;
+}
+
+.back-button {
+  background: #dc3545;
+  color: white;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.back-button:hover {
+  background: #c82333;
+  padding: 10px;
+}
+.custom-file-upload {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.custom-file-upload input {
+  display: none; /* Hide default file input */
+}
+
+.custom-file-upload label {
+  background-color: #4CAF50;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.custom-file-upload span {
+  font-size: 14px;
+  color: #333;
+}
+
+/* Upload Success Message */
+.upload-success {
+  color: green;
+  font-weight: bold;
+  margin-top: 5px;
+}

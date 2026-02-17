@@ -1,0 +1,158 @@
+/* Main Community Page */
+.community-page {
+  padding: 20px;
+  background-color: #f8f8f8;
+}
+
+/* Products Section */
+.products-section {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.product-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  overflow: hidden;
+  width: 250px;
+}
+
+.product-image {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 15px;
+}
+
+.product-info h3 {
+  font-size: 16px;
+  font-weight: bold;
+  color: #333;
+}
+
+.read-more {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.read-more:hover {
+  background-color: #388e3c;
+}
+
+/* Community Posts Section */
+.posts-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.post-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.post-image {
+  width: 120px;
+  height: 100px;
+  border-radius: 5px;
+  object-fit: cover;
+}
+
+.post-content {
+  flex: 1;
+}
+
+.post-header {
+  font-size: 14px;
+  color: #555;
+}
+
+.user-name {
+  font-weight: bold;
+  color: #333;
+}
+
+.post-time {
+  font-size: 12px;
+  color: #777;
+}
+
+.post-crop {
+  font-size: 12px;
+  color: #2c7a2c;
+  font-weight: bold;
+}
+
+.post-question {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 5px 0;
+  color: black;
+}
+
+.post-description {
+  font-size: 14px;
+  color: #555;
+}
+
+.post-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-top: 10px;
+  color: #777;
+}
+
+.solved-badge {
+  background: #3c329f;
+  color: white;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+/* Ask Community Button */
+.ask-button {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  display: block;
+  margin: 20px auto;
+}
+
+.ask-button:hover {
+  background-color: #0056b3;
+}
+.like-section {
+  background-color: transparent;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  display: block;
+  margin: 20px auto;
+}
